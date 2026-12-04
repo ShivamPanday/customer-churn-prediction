@@ -71,7 +71,7 @@ churn-prediction-app/
 
 1. Pushed this whole folder to a **public** GitHub repo — including the trained
    `models/` folder (small enough to commit directly; no need for Git LFS).
-2. Then, Gone to [share.streamlit.io](https://share.streamlit.io) and signed in with GitHub.
+2. Then, went to [share.streamlit.io](https://share.streamlit.io) and signed in with GitHub.
 3. Then, Clicked **New app** → select your repo → set main file to `app.py` → **Deploy**.
 4. Got a public URL for this project `https://customer-churn-prediction-shivampanday.streamlit.app/`.
 
@@ -82,7 +82,7 @@ The best model was Logistic Regression and its score results on this dataset: ~8
 (churn datasets are naturally imbalanced, so F1 and AUC matter more than
 raw accuracy here).
 
-## ✍️ Resume bullet (once deployed)
+## ✍️ Summary
 
 > Built and deployed an end-to-end customer churn prediction model
 > (Logistic Regression, 84% ROC-AUC) as a live Streamlit web app, enabling real-time
