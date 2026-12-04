@@ -4,7 +4,6 @@ An end-to-end machine learning project that predicts whether a telecom customer
 is likely to churn, with a live interactive web app for real-time predictions.
 
 **Live demo:** [Customer Churn Prediction Streamlit App](https://customer-churn-prediction-shivampanday.streamlit.app/)
-**Video walkthrough:** [End-to-End Customer Churn Prediction](https://www.youtube.com/watch?v=UrsalURTS9g)
 
 ---
 
@@ -28,7 +27,7 @@ is likely to churn, with a live interactive web app for real-time predictions.
 ```
 churn-prediction-app/
 ├── data/
-│   └── WA_Fn-UseC_-Telco-Customer-Churn.csv   ← you add this (see setup)
+│   └── WA_Fn-UseC_-Telco-Customer-Churn.csv   ← (see setup)
 ├── models/                                     ← generated after training
 │   ├── churn_model.pkl
 │   ├── scaler.pkl
@@ -46,7 +45,7 @@ churn-prediction-app/
 1. **Clone this repo and create a virtual environment:**
    ```bash
    python -m venv venv
-   source venv/bin/activate   # Windows: venv\Scripts\activate
+   venv\Scripts\activate
    pip install -r requirements.txt
    ```
 
@@ -68,29 +67,28 @@ churn-prediction-app/
    ```
    Opens at `http://localhost:8501`.
 
-## 🚀 Deploying for free (Streamlit Community Cloud)
+## 🚀 Deploying on Streamlit Community Cloud
 
-1. Push this whole folder to a **public** GitHub repo — including the trained
+1. Pushed this whole folder to a **public** GitHub repo — including the trained
    `models/` folder (small enough to commit directly; no need for Git LFS).
-2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-3. Click **New app** → select your repo → set main file to `app.py` → **Deploy**.
-4. You'll get a public URL like `https://your-app-name.streamlit.app` —
-   put this on your resume next to this project.
+2. Then, Gone to [share.streamlit.io](https://share.streamlit.io) and signed in with GitHub.
+3. Then, Clicked **New app** → select your repo → set main file to `app.py` → **Deploy**.
+4. Got a public URL for this project `https://customer-churn-prediction-shivampanday.streamlit.app/`.
 
 ## 📊 Results
 
-After training, check `models/metrics.json` for exact numbers on your run.
-Typical results on this dataset: ~80% accuracy, ~0.60 F1-score, ~0.84 ROC-AUC
+After training, checked `models/metrics.json` for exact numbers on my run.
+The best model was Logistic Regression and its score results on this dataset: ~80% accuracy, ~0.59 F1-score, ~0.84 ROC-AUC
 (churn datasets are naturally imbalanced, so F1 and AUC matter more than
-raw accuracy here — worth mentioning in interviews).
+raw accuracy here).
 
 ## ✍️ Resume bullet (once deployed)
 
 > Built and deployed an end-to-end customer churn prediction model
-> (XGBoost, 84% ROC-AUC) as a live Streamlit web app, enabling real-time
+> (Logistic Regression, 84% ROC-AUC) as a live Streamlit web app, enabling real-time
 > churn-risk predictions from customer input.
 
-## 🔮 Possible extensions (if you want to go further)
+## 🔮 Possible extensions
 
 - Add SHAP values to explain *why* a customer is predicted to churn
 - Add a batch-prediction mode (upload a CSV of many customers at once)
